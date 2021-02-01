@@ -45,7 +45,7 @@ Add contributions to feature branch (in folder src/original/'initials lab instut
 	
 ##### In GitHub, make pull request from new feature branch to develop for approval
 On github.com, select the **Pull Requests** tab and click on **New pull request**. 
-![new pull request](images/pullrequest.png)
+![new pull request](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/pullrequest.png)
 In the drop-down for **base** select the **develop** branch and under **compare** select the branch with your commits. Click on create pull request. 
 
  
