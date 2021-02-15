@@ -6,7 +6,7 @@
 
 We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps. Currently, TF2.3 is accepting code written in Python. Code can be submitted directly as .py files by creating a feature branch of this repository (described below).
 
-Contribution of the following is **optional** but helpful:
+Contribution of the following is encouraged but **optional**:
 - .py test files
 - test data
 - files containing other relevant data or information, e.g. typical real-world applications of code, scripts, known features and limitations, citations etc.
