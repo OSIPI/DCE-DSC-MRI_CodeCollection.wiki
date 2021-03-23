@@ -6,5 +6,7 @@ Welcome to the DCE-DSC-MRI_CodeCollection wiki!
 ### Information for people testing code in the Collection:
 [How to test code contributions](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/wiki/How-to-test-code-contributions).
 
-### Information for people wanting to use code in the Collection:
-
+### Information for people looking for code to use
+[https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/wiki/About-the-OSIPI-DSC--DCE-MRI-Code-Collection]
+https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/wiki/Repository-structure
+[https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/wiki/About-testing]
