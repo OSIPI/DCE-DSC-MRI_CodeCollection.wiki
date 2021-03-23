@@ -11,3 +11,6 @@
 [About the Collection](Home)  
 [Repository structure](Repository-structure)  
 [About testing](About-testing)
+
+#### Other:
+[Authorship Policy](Authorship-Policy)
