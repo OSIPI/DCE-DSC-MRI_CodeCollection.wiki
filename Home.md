@@ -6,7 +6,7 @@ Welcome to the DCE-DSC-MRI_CodeCollection wiki!
 [How to contribute code to the Collection](How-to-contribute-code)
 
 ### Information for members developing tests for the Collection:
-[How to test code contributions](How-to-test-code-contributions)
+[How to test code contributions](How-to-test-code-contributions)  
 [About testing](About-testing)
 
 ### Information for those looking for code to use
