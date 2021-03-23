@@ -1,3 +1,5 @@
+#WIP
+
 # General approach
 Code contributions should be tested using the Pytest unit testing package. Code outputs are compared with supplied reference values for multiple sets of inputs. The tests implemented for T1 measurements should be used as a template: LINK
 
@@ -20,10 +22,9 @@ Reference values may not be the "true" values. The software is being tested, not
 
 For in-vivo test data, reference values should be provided. For in-vivo data, this may be in-house software used to process a clinical dataset. For a DRO, this will be the software used to synthesise the data from the specified reference values.
 
-
-
 # Implementation
 ## Create new branch
 ## Parsing the test data for pytest
 ## Documenting the test data
 ## Writing the tests
+## Submit pull request
