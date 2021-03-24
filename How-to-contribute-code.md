@@ -29,6 +29,9 @@ Further details can be submitted in a text file if necessary.
 
 Code submission can be performed directly to the repository by creating a feature branch containing the contributor information described above. A step by step guide is provided as follows:
 
+##### Installing Git
+To install a fresh copy of Git or to upgrade to the latest version, please follow the instructions outlined in: [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
 ##### Clone repo and switch to develop branch
 	$git clone https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection.git
 	$git switch develop
@@ -47,5 +50,3 @@ Add contributions to feature branch (in folder src/original/'initials lab instut
 On github.com, select the **Pull Requests** tab and click on **New pull request**. 
 ![new pull request](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/pullrequest.png)
 In the drop-down for **base** select the **develop** branch and under **compare** select the branch with your commits. Click on create pull request. 
-
- 
