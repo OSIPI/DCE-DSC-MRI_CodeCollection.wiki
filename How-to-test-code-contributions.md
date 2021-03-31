@@ -1,5 +1,5 @@
 This page is a guide for Taskforce members who are implementing unit tests for the repository.
-We focus here on the **technical procedure**: please first read this [information](About-testing) on the general approach to unit testing in OSIPI TF2.3, including the number of tests, type of data, choice of reference values etc.
+We focus here on the **technical procedure**: please first read about the OSIPI Taskforce 2.3 [testing approach](The-testing-approach), including the extent of testing, types of data, selection of reference values etc.
 
 A basic introduction to pytest is provided [here](Pytest-basics).
 
