@@ -32,7 +32,7 @@ The exact nature of tests and reference values will depend on the functionality 
 - Ideally, the values, software and protocols used to obtain the reference values will be citeable as a publication, DOI or similar.
 
 ### Tolerance
-For various reasons (noise, different analysis methods etc.) we do not expect measured and reference values to be identical. Therefore a tolerance should be specified for each group of tests. The test writer (and the Taskforce as a whole) will need to judge what is a "reasonable" tolerance depending on the functionality being tested and the data used, e.g. a function claiming to reproduce the Parker population-averaged AIF model should meet a very low tolerance, whereas a higher tolerance will be required for measuring $K^{Trans}$ in a noisy dataset.
+For various reasons (noise, different analysis methods etc.) we do not expect measured and reference values to be identical. Therefore a tolerance should be specified for each group of tests. The test writer (and the Taskforce as a whole) will need to judge what is a "reasonable" tolerance depending on the functionality being tested and the data used, e.g. a function claiming to reproduce the Parker population-averaged AIF model should meet a very low tolerance, whereas a higher tolerance will be required for measuring *K*<sup>Trans</sup> in a noisy dataset.
 
 It may be necessary to specify an absolute as well as a relative tolerance, e.g. if reference values close to zero are used.
 
