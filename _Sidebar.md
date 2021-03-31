@@ -5,7 +5,7 @@
 
 #### For members developing tests for the Collection:
 [The testing approach](The-testing-approach)  
-[How to test code](How-to-test-code-contributions)  
+[Testing procedure](Testing-procedure)  
 [Pytest basics](Pytest-basics)
 
 #### For those looking for code to use:
