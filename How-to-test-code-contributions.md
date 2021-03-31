@@ -38,7 +38,7 @@ This contains 3 functions: one for each data set (there is a bit of code repetit
 - **Reads** the test data. We have used pandas here to read the csv-format data into a dataframe.
 - **Assign** values for each variable to a *list* of test cases. We may need to **convert** between units:  
 `r1_ref = (df['R1']*1000.).tolist() # convert /ms to /s`  
-The aim is to make sure that we output the *same units for all test datasets*. Code contributions may require input with different units, thus further conversion may be necessary within the test functions (see below).
+The aim is to make sure that we output the *same units for all test datasets*. Different code contributions may require parameters in different units, thus further conversion may be necessary within the test functions (see below).
 - **Specify the tolerance(s)** for this dataset. We add this information to our list of tuples.
 - **Return** the dataset as a *list of tuples*, e.g.  
 `pars = list(zip(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol))`  
@@ -62,7 +62,8 @@ Note the list of argument names and its order should match both the test functio
 
 Each test function includes the following steps:
 - **Function declaration**. The name should indicate the functionality, code contribution and sub-functionality being tested. Each test function should be decorated:
-```@parameters
+```
+@parameters
 def test_ST_SydneyAus_t1_VFA_nonlin(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol):
 ```
 - **Prepare input data**. We cannot guarantee that all code contributions will expect inputs in the same units. It may be necessary to convert some parameters:
@@ -84,12 +85,12 @@ np.testing.assert_allclose( [r1_nonlin_meas], [r1_ref], rtol=r_tol, atol=a_tol )
 Many different assert functions are available. In this example, it "compares the difference between actual and desired to atol + rtol * abs(desired)".
 
 ### Running the tests locally
-To check that the tests are working locally, navigate to the root directory of the repository:
+To check that the tests are working locally, open a python console and navigate to the root directory of the repository:
 ```
 import pytest
 pytest.main(["--maxfail=5"])
 ```
-Pytest has many command line options to control the type and size of the output. A "." will be shown for each test case that passes, a "F" for each case that fails. For test failures, further information including parameters (the "label" variable is helpful here) and output values are shown.
+Pytest has many command line options to control the nature of the output. A "." will be shown for each test case that passes, a "F" for each case that fails. For test failures, further information including the parameters (the "label" variable is helpful here), and measured and expected output values are shown.
 
 ### Dealing with test failures
 TBC
