@@ -1,31 +1,37 @@
-# Guidelines for code contribution
+OSIPI taskforce 2.3 exists to collect source code from members of the perfusion community. We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps. Key required areas of functionality are listed under the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) but the list is not exhaustive.
 
-*Note: The guidelines for code contribution will be updated if necessary, as we progress through different milestones of the OSIPI initiative. All queries regarding code submission can be submitted using the label 'question' on the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) or addressed to [Sudarshan Ragunathan](mailto:sudarshan.ragunathan@gmail.com).*
-
-## Process for code contribution
-
-We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps. Currently, TF2.3 is accepting code written in Python. Code can be submitted directly as .py files by creating a feature branch of this repository (described below).
-
-Contribution of the following is encouraged but **optional**:
+## What is a code contribution?
+Currently, we are inviting contributions of source code files written in Python. Contribution of the following is encouraged but **optional**:
 - .py test files
-- test data
+- any test data
 - files containing other relevant data or information, e.g. typical real-world applications of code, scripts, known features and limitations, citations etc.
+
+## How do I contribute code (in a nutshell)?
+Code can be contributed using Git. Briefly:
+- Create a new feature branch from the *develop* branch. The branch name should begin with your initials, e.g. SR_BNI_CodeContribution
+- Add the files
+- Submit a pull request to merge the branch back into *develop*
+
+Queries regarding code submission can be submitted using the label 'question' on the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) or addressed to [Sudarshan Ragunathan](mailto:sudarshan.ragunathan@gmail.com).
 
 If you would prefer to contribute via email or another mechanism, please contact the [task force leads](https://www.osipi.org/task-force-2-3/) or [Sudarshan Ragunathan](mailto:sudarshan.ragunathan@gmail.com).
 
+Click here for [detailed instructions]() for contributing via Git.
 
-## Essential contributor information
+## How should my code contribution be structured?
 
-To help facilitate an organized approach to house community contributed source code for the different components of the DCE/DSC pipeline, we ask contributors to provide the following information **as part of the source code folder names**:
+To help facilitate an organized approach to housing community-contributed source code, we ask contributors to submit their source code in the following location:  
 
+**src/original/\<initials\>_\<institution\>\<country\>**, e.g. src/original/ST_SydneyAus  
+
+Within this folder, the structure is up to you and you may include multiple types of functionality.  
+Further information should be included (e.g. in a readme file or within source code files):
 - Identify the component of the DCE/DCE pipeline that the code is intended to represent
+- Name of author(s)
 - Name of the contributor's institution / organization
 - Name of the contributor's lab / research group ( if applicable)
-- Author of code (can also include in the source code) 
 
-Further details can be submitted in a text file if necessary.
-
-## How to submit code
+## How to submit code using Git (detailed explanation)
 
 Code submission can be performed directly to the repository by creating a feature branch containing the contributor information described above. A step by step guide is provided as follows:
 
@@ -40,13 +46,13 @@ Git status should say that you are now on branch develop.
 ##### Create new feature branch
 	$git checkout -b <initials_featurebranchname>
 	
-Add contributions to feature branch (in folder src/original/'initials lab instution')
+Add contributions to feature branch (in folder src/original/\<initials\>_\<institution\>\<country\>)
 ##### Push feature branch to remote
 	$git add <all_untracked_files>
 	$git commit -m "Commit Message"
 	$git push -u origin <feature_branch_name>
 	
-##### In GitHub, make pull request from new feature branch to develop for approval
+##### In GitHub, make a pull request from your new feature branch to *develop* for approval.
 On github.com, select the **Pull Requests** tab and click on **New pull request**. 
 ![new pull request](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/pullrequest.png)
 In the drop-down for **base** select the **develop** branch and under **compare** select the branch with your commits. Click on create pull request. 
