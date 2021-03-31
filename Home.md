@@ -1,5 +1,4 @@
-# This wiki is under construction. Much of the existing content is incorrect or out-of-date.
+## About OSIPI TF2.3 and this repository
+The ISMRM Open-Source Initiative for Perfusion Imaging (OSIPI) aims to promote the sharing of perfusion imaging software in order to reduce duplication, improve reproducibility and speed up translation. This DCE-DSC-MRI_CodeCollection code library is maintained by Taskforce 2.3 of OSIPI and aims to collect, test and share open-source perfusion imaging code for use in research and software development. Code contributions can include modules covering one or more steps within the image processing pipeline, for example T1 mapping, converting signal to concentration and pharmacokinetic modelling. A further aim of OSIPI is to develop a fully tested and harmonised code library, drawing on the contributions within this repository.
 
-#### About OSIPI TF2.3 and this repository
-
-#### How to get involved
+If you would like to contribute to the OSIPI initiative please email the contacts listed on our website.
