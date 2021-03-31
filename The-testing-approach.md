@@ -1,5 +1,7 @@
 Collection and testing of contributed open-source code is a current focus of the Taskforce. At present, we are focusing on developing unit tests for each type of functionality, e.g. T1 measurement, pharmacokinetic models etc. At a later stage, we will develop integration tests involving multiple elements of functionality.
 
+This page describes the general approach of Taskforce 2.3 to code testing. The procedure for developing and implementing tests is described in detail [here](Testing-procedure).
+
 ### What is a unit test?
 A unit test executes a function with a specified set of input parameters and compares with actual vs. expected outputs. If these are equal, with a specified tolerance, the test passes. If not, it fails.
 
@@ -40,4 +42,4 @@ It may be necessary to specify an absolute as well as a relative tolerance, e.g.
 It is anticipated that some specific test cases may fail. These can be specified as "expected failures".
 
 ### How are tests implemented in the repository?
-Unit tests are implemented using the *pytest* package. The pytest *parametrize* decorator makes testing multiple cases straightforward. Details on how to implement tests are available [here](How-to-test-code-contributions).
+Unit tests are implemented using the *pytest* package. The pytest *parametrize* decorator makes testing multiple cases straightforward. The procedure for developing and implementing tests is described [here](Testing-procedure).
