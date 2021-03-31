@@ -69,7 +69,7 @@ def test_ST_SydneyAus_t1_VFA_nonlin(label, fa_array, tr_array, s_array, r1_ref, 
 ```
 tr = tr_array[0] * 1000. # convert s to ms
 ```
-- Run the code to generate the "measured" output:
+- **Run the code** to generate the "measured" output:
 ```
 [s0_nonlin_meas, t1_nonlin_meas] = VFAT1mapping( fa_array, s_array, tr, method = 'nonlinear' )
 ```
