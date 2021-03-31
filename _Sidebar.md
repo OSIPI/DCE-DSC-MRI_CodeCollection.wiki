@@ -4,8 +4,8 @@
 [How to contribute code](How-to-contribute-code)
 
 #### For members developing tests for the Collection:
-[How to test code](How-to-test-code-contributions)  
 [About testing](About-testing)  
+[How to test code](How-to-test-code-contributions)  
 [Pytest basics](Pytest-basics)
 
 #### For those looking for code to use:
