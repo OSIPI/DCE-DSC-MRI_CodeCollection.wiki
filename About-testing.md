@@ -35,4 +35,4 @@ It may be necessary to specify an absolute as well as a relative tolerance, e.g.
 It is anticipated that some specific test cases may fail. These can be specified as "expected failures".
 
 ### How are tests implemented in the repository?
-Unit tests are implemented using the *pytest* package. The pytest *parametrize* decorator makes testing multiple cases straightforward. Details on how to implement tests are available [here](How to test code contributions ).
+Unit tests are implemented using the *pytest* package. The pytest *parametrize* decorator makes testing multiple cases straightforward. Details on how to implement tests are available [here](How-to-test-code-contributions).
