@@ -10,9 +10,14 @@ The present focus of the taskforce is to develop unit tests to verify the *scien
 **Github Actions** has been utilized for automated testing of the community contributed source code. Tests are run every time the repository is modified. The status of testing is shown at the beginning of this document by the **Github** status image denoted by **ci passing**. Clicking on it will take you to [Github Actions](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/actions) where a detailed report with past build information will be available. 
 
 ### What is the standard for *pass* vs. *fail*?
-For most perfusion functionality, there is no clear "gold standard" that can be used to assess the scientific performance of code. Our strategy is to verify "reasonable" agreement between the output of contributed code with output obtained from multiple external software packages that are themselves citeable, or that have been used/described in citeable research. In general, we would expect code contributions to "pass" most of the tests, unless there is a major bug!
+For most perfusion functionality, there is no clear "gold standard" that can be used to assess the scientific performance of code. For example:
+- DRO reference values depend on the specific code used to simulate the data
+- In-vivo results depend on the code used to fit the data
+- Reference values from the literature (or specification values for a phantom) depend on the acquisition and processing methods used to obtain these and may not reflect the test data.
 
-In the longer term, it may be possible to explore performance quantitatively and in more detail.
+Our strategy is therefore to verify "reasonable" agreement between the output of contributed code with output obtained from multiple external software packages that are themselves citeable, or that have been used/described in citeable research. In general, we would expect code contributions to "pass" most of the tests, unless there is a major bug!
+
+In the longer term, it may be possible to explore quantitative performance in more detail.
 
 ### How much testing is done?
 We suggest that each type of functionality should be tested using 3 different sources of data: 2 sources of real scan data and 1 source of synthetic data. For example, the present tests of T1 measurement use data from (i) in-vivo prostate scans, (ii) in-vivo brain scans and (iii) a QIBA digital reference object. Within each data set, we suggest that multiple different cases should be tested, e.g. multiple voxels/ROIs in different tissues. For unit testing, it is not necessary to process entire images since this will make the tests slow.
