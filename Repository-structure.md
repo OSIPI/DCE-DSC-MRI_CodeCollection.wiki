@@ -1,12 +1,20 @@
-WIP
-
 ## Branch Structure
+The default and working branch of the repository is *develop*.
+Other feature branches may contain code and tests that have been contributed but not yet completed, re-structured and approved by the taskforce.
 
 ## Folder Structure
-The main components of the repository comprise 3 folders and the configuration files for automated testing. 
+### Contributed source code
+Source code contributions are organised by contributor and institution: **src/original/\<contribution\>**, e.g. src/original/ST_SydneyAus  
+Each folder may include more than one type of functionality. In general, this code is provided in its original form, i.e. it has not been modified by the taskforce. Some limited changes may be required to permit testing, however.
 
-The **doc** folder contains all documentation pertaining to the operation of TF 2.3.
+### Tests
+Unlike the source code, tests developed by the taskforce are organised according to the type of functionality: **/test/\<functionality\>**, e.g. /test/T1_mapping/  
+Within each folder, a test file will be created for each code contribution that includes the type of functionality, e.g.  
+test/T1_mapping/test_t1_ST_SydneyAus.py  
+test/T1_mapping/test_t1_MJT_EdinburghUK.py  
 
-The **src** folder contains the community contributed src code. Within **src**, the **original** folder contains the code to be tested, and the **tested** folder will house code that has been tested in the current or previous milestones. Within these folders, contributions are stored in Functionality/Initials_InstitutionCountry, e.g. src/original/T1/AB_YaleUSA.
-
-The **test** folder contains the test files corresponding to the contributed code in **src**. Each contributed source code will have a corresponding test file in this folder. The directory structure does not necessarily have to mirror that of the **src** folder. 
+### Information
+Information about the code and the repository is available in:
+- [Wiki](Home): documentation and guides
+- [doc/code_contributions_record.csv](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/code_contributions_record.csv): record of code contributions and tests
+- [Issues](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/issues): issues raised, calls for code contributions and other developments to the repository
