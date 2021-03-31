@@ -16,7 +16,7 @@ Queries regarding code submission can be submitted using the label 'question' on
 
 If you would prefer to contribute via email or another mechanism, please contact the [task force leads](https://www.osipi.org/task-force-2-3/) or [Sudarshan Ragunathan](mailto:sudarshan.ragunathan@gmail.com).
 
-Click here for [detailed instructions]() for contributing via Git.
+See below for detailed instructions on contributing code via Git.
 
 ## How should my code contribution be structured?
 
