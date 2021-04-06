@@ -10,7 +10,7 @@ Contribution of the following is encouraged but **optional**:
 
 ## How do I contribute code (in a nutshell)?
 Code can be contributed using Git. Briefly:
-- Create a new feature branch from the *develop* branch. The branch name should begin with your initials, e.g. SR_BNI_CodeContribution
+- Create a new feature branch from the *develop* branch. The branch name should begin with your initials followed by the institute abbreviation, e.g. SR_BNI_CodeContribution
 - Add the files
 - Submit a pull request to merge the branch back into *develop*
 
