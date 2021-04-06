@@ -1,7 +1,9 @@
-OSIPI taskforce 2.3 exists to collect source code from members of the perfusion community. We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps. Key required areas of functionality are listed under the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) but the list is not exhaustive.
+OSIPI taskforce 2.3 exists to collect source code from members of the perfusion community. We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps.
 
 ## What is a code contribution?
-Currently, we are inviting contributions of source code files written in Python. Contribution of the following is encouraged but **optional**:
+Currently, we are inviting contributions of source code files written in Python. Key required areas of functionality are listed under the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) but the list is not exhaustive.
+
+Contribution of the following is encouraged but **optional**:
 - .py test files
 - any test data
 - files containing other relevant data or information, e.g. typical real-world applications of code, scripts, known features and limitations, citations etc.
