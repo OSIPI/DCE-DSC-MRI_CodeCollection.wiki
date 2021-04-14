@@ -112,7 +112,7 @@ How to deal with test failures will depend on the functionality being tested. We
 - Adjust the tolerances appropriate to the test data (e.g. range of values, noise level). The tester (with help from other taskforce members) will need to make a scientific judgement as to what constitutes an acceptable tolerance.
 - If a small number of cases continue to fail, try to find the reason. Depending on the reason, either mark the cases as *expected failures* (e.g. poor accuracy is expected for this particular combination of parameters) or remove cases from the test data (e.g. poor quality data).
 - If the tested code continues to fail "unreasonably", raise a github *issue* and/or liaise with the code contributor to discuss potential causes.
-- Document specific failures and general issues etc. under the test function declaration:
+- Document specific failures and general issues under the test function declaration:
 ```
 @osipi_parametrize(arg_names, test_data, xf_labels = ['Pat5_voxel5_prostaat'])
 def test_ST_SydneyAus_t1_VFA_lin(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol):
