@@ -44,27 +44,40 @@ The aim is to make sure that we output the *same units for all test datasets*. D
 `pars = list(zip(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol))`  
 `return pars`  
 
-### Writing the test functions
+### Writing a test module
 The basic approach is to create a test module file for one of the code contributions, e.g. test/T1_mapping/test_t1_ST_SydneyAus.py  
 Once this is up and running, additional test functions can be created to test other contributions using the same data, e.g. test_t1_MJT_EdinburghUK.py  
-Within the module, there will be one or more test function. For example, the T1 code contributions include linear- and non-linear fitting algorithms, thus a test function is provided for each.  
-Note that test filenames and function names should include "test" in order to be recognised by *pytest*.  
 
-The first step is to define a *parametrize* decorator that will be used to decorate each test function:
+Within the test module, there will be one or more test functions. For example, the T1 code contributions include linear- and non-linear fitting algorithms, thus a test function is provided for each. Note that test filenames and function names should include "test" in order to be recognised by *pytest*.  
+
+The first step is to import pytest, helper functions and the test cases:
 ```
-parameters = pytest.mark.parametrize('label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol',
-                     t1_data.t1_brain_data() +
-                     t1_data.t1_quiba_data() +
-                     t1_data.t1_prostate_data()                     
-                     )
+import pytest
+import numpy as np
+from ..helpers import osipi_parametrize # helper for running tests on multiple cases
+from . import t1_data # module for providing all t1 test cases
+from src.original.ST_USydAUS_DCE.VFAT1mapping import VFAT1mapping # functions to test
 ```
-Note the list of argument names and its order should match both the test function signature and the format of the output data returned by the read-data helpful functions. In this example, we combine all three datasets to generate a single *parametrize* decorator.
+Then get the test data and create a string specifying the argument names of the test functions. The list of argument names matches both the test function signature and the order in which parameters are returned by the *t1_data* functions. In this example, we combine all three datasets to make a single list of test cases:
+```
+arg_names = 'label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol'
+test_data = (
+    t1_data.t1_brain_data() +
+    t1_data.t1_quiba_data() +
+    t1_data.t1_prostate_data()
+    )
+```
+
+We're now ready to define the test functions.
 
 Each test function includes the following steps:
-- **Function declaration**. The name should indicate the functionality, code contribution and sub-functionality being tested. Each test function should be decorated:
+- **Apply *parametrize* decorator** using the variables specified above as arguments. This tells *pytest* to run the test function with each test case in the list. Using the *xf_labels* argument we can mark any test cases that are expected to fail by listing their *labels*.
 ```
-@parameters
-def test_ST_SydneyAus_t1_VFA_nonlin(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol):
+@osipi_parametrize(arg_names, test_data, xf_labels = ['Pat5_voxel5_prostaat'])
+```
+- **Function declaration**. The name should indicate the functionality, code contribution and sub-functionality being tested:
+```
+def test_ST_SydneyAus_t1_VFA_lin(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol):
 ```
 - **Prepare input data**. We cannot guarantee that all code contributions will expect inputs in the same units. It may be necessary to convert some parameters:
 ```
@@ -78,7 +91,7 @@ tr = tr_array[0] * 1000. # convert s to ms
 ```
 r1_nonlin_meas = 1000./t1_nonlin_meas # convert T1 (ms) to R1 (/s) 
 ```
-- Use an assert statement to compare measured and reference outputs, to determine whether the test will pass:
+- **Assert statement** to compare measured and reference outputs, to determine whether the test will pass:
 ```
 np.testing.assert_allclose( [r1_nonlin_meas], [r1_ref], rtol=r_tol, atol=a_tol )
 ```
@@ -93,4 +106,17 @@ pytest.main(["--maxfail=5"])
 Pytest has many command line options to control the nature of the output. A "." will be shown for each test case that passes, a "F" for each case that fails. For test failures, further information including the parameters (the "label" variable is helpful here), and measured and expected output values are shown.
 
 ### Dealing with test failures
-TBC
+It is likely that some of the tests will fail initially. For example, due to noisy data, algorithm differences etc.  
+All of the test cases should either pass or be marked as *expect failures* when the new tests are merged into *develop*.  
+How to deal with test failures will depend on the functionality being tested. We suggest the following approach:
+- Adjust the tolerances appropriate to the test data (e.g. range of values, noise level). The tester (with help from other taskforce members) will need to make a scientific judgement as to what constitutes an acceptable tolerance.
+- If a small number of cases continue to fail, try to find the reason. Depending on the reason, either mark the cases as *expected failures* (e.g. poor accuracy is expected for this particular combination of parameters) or remove cases from the test data (e.g. poor quality data).
+- If the tested code continues to fail "unreasonably", raise a github *issue* and/or liaise with the code contributor to discuss potential causes.
+- Document specific failures and general issues etc. under the test function declaration:
+```
+@osipi_parametrize(arg_names, test_data, xf_labels = ['Pat5_voxel5_prostaat'])
+def test_ST_SydneyAus_t1_VFA_lin(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol):
+    # NOTES:
+    #   Signal is scaled to prevent multiple test failures for prostate test cases.
+    #   Expected fails: 1 low-SNR prostate voxel
+```
