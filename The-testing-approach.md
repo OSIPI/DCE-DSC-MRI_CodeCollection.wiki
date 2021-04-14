@@ -39,7 +39,7 @@ For various reasons (noise, different analysis methods etc.) we do not expect me
 It may be necessary to specify an absolute as well as a relative tolerance, e.g. if reference values close to zero are used.
 
 ### Expected fails
-It is anticipated that some specific test cases may fail. These can be specified as "expected failures".
+Specific test cases may fail without there being an issue with the source code. These cases will be documented within the test function and marked as *expected failures*.
 
 ### How are tests implemented in the repository?
 Unit tests are implemented using the *pytest* package. The pytest *parametrize* decorator makes testing multiple cases straightforward. The procedure for developing and implementing tests is described [here](Testing-procedure).
