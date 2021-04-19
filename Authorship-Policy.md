@@ -1,5 +1,5 @@
 ### (DRAFT AUTHORSHIP CRITERIA STATEMENT)
-For publications resulting from the work of Taskforce 2.3, the followed adapted ICMJE authorship criteria apply:
+For publications resulting from the work of Taskforce 2.3, the followed adapted [ICMJE](http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) authorship criteria apply:
 
 1. Substantial and sustained contribution to the conception and planning of the work.
 2. Substantial contribution to organisation and management of taskforce activity, including the code repository.
