@@ -12,7 +12,7 @@
 [About the Collection](Home)  
 [Repository structure](Repository-structure)  
 [The testing approach](The-testing-approach)  
-[The testing approach](The-testing-approach)
+[The testing approach](The-testing-approach)  
 [Viewing the test results](Viewing-the-test-results)  
 
 #### Other:
