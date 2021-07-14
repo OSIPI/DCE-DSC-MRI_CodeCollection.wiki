@@ -31,7 +31,7 @@ An example test file is shown as follows. Details on the test-specific code can 
 	def test_capital_case():
 	    assert capital_case('perfusion') == 'Perfusion'
 	    
-It is important to note that the *test_* prefix convention use continues within the test file as well to denote which functions perform the test routines. In another example shown below, the test cases and the functions being tested are locted in different files. 
+It is important to note that the *test_* prefix convention use continues within the test file as well to denote which functions perform the test routines. In another example shown below, the test cases and the functions being tested are located in different files. 
 
 	#Example 2: test_example_functions.py
 	
