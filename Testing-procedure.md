@@ -30,7 +30,7 @@ Each row of the CSV file contains a test case (e.g. 1 voxel or ROI). Each test c
 - **reference output values** to compare against code output
 
 ### Reading the test data
-In our test functions, we will used the *parametrize* decorator. This automatically runs the same test function using multiple sets of input parameters (e.g. multiple voxels). This is very convenient, but we need to format the test data before passing to *parametrize*. The required format is a *list of tuples*: each list item is a tuple containing all of the information (label, parameters, reference values etc.) for a specific test case.
+In our test functions, we will use the *parametrize* decorator. This automatically runs the same test function using multiple sets of input parameters (e.g. multiple voxels). This is very convenient, but we need to format the test data before passing to *parametrize*. The required format is a *list of tuples*: each list item is a tuple containing all of the information (label, parameters, reference values etc.) for a specific test case.
 
 For T1 mapping this is achieved in the [test/T1_mapping/t1_data.py](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/test/T1_mapping/t1_data.py) module.  
 This contains 3 functions: one for each data set (there is a bit of code repetition here, but in general the datasets may come in different formats). Each function performs the following:
