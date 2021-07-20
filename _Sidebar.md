@@ -9,7 +9,8 @@
 [Pytest basics](Pytest-basics)
 
 #### For those looking for code to use:
-[About the Collection](Home)  
+[About the Collection](Home) 
+[Python Dependency List](Python-Dependency-List) 
 [Repository structure](Repository-structure)  
 [The testing approach](The-testing-approach)  
 [Viewing the test results](Viewing-the-test-results)  
