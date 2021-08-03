@@ -9,7 +9,8 @@ In a nutshell, the procedure for adding/modifying tests for a specific area of f
 - Add test datasets
 - Write new test functions
 - Check that tests run locally
-- Push to github and submit a pull request to merge with the *develop* branch
+- Push to github and submit a pull request to merge with the *develop* branch.
+- Request a "review" of the pull request from one of the task force co-leads and from anyone else as required.
 
 The following sections cover specific aspects of this process. The existing [tests for T1 measurement](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/tree/develop/test/T1_mapping) will be used for illustration.
 
@@ -44,6 +45,7 @@ The aim is to make sure that we output the *same units for all test datasets*. D
 `pars = list(zip(label, fa_array, tr_array, s_array, r1_ref, s0_ref, a_tol, r_tol))`  
 `return pars`  
 
+Using a separate module to read and parse the test data reduces repetition. Alternatively, we could read/parse the data in each test file, but since all T1 contributions are tested using the same data, this is unnecessary.
 ### Writing a test module
 The basic approach is to create a test module file for one of the code contributions, e.g. test/T1_mapping/test_t1_ST_SydneyAus.py  
 Once this is up and running, additional test functions can be created to test other contributions using the same data, e.g. test_t1_MJT_EdinburghUK.py  
@@ -95,15 +97,15 @@ r1_nonlin_meas = 1000./t1_nonlin_meas # convert T1 (ms) to R1 (/s)
 ```
 np.testing.assert_allclose( [r1_nonlin_meas], [r1_ref], rtol=r_tol, atol=a_tol )
 ```
-Many different assert functions are available. In this example, it "compares the difference between actual and desired to atol + rtol * abs(desired)".
+Many different assert functions are available. In this example, it "compares the difference between measured and reference to atol + rtol * abs(reference)".
 
 ### Running the tests locally
 To check that the tests are working locally, open a python console and navigate to the root directory of the repository:
 ```
 import pytest
-pytest.main(["--maxfail=5"])
+pytest.main(["-k ST_SydneyAus", "--maxfail=5"])
 ```
-Pytest has many command line options to control the nature of the output. A "." will be shown for each test case that passes, a "F" for each case that fails. For test failures, further information including the parameters (the "label" variable is helpful here), and measured and expected output values are shown.
+Pytest has many command line options to control the execution and output. For example, the "-k" flag can be used to run a subset of the tests, to reduce the execution time. A "." will be shown for each test case that passes and a "F" for each case that fails. For test failures, further information including the parameters (the "label" variable is helpful here), and measured and expected output values are shown.
 
 ### Dealing with test failures
 It is likely that some of the tests will fail initially. For example, due to noisy data, algorithm differences etc.  
