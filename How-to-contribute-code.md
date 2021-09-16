@@ -33,9 +33,18 @@ Further information should be included (e.g. in a readme file or within source c
 - Name of the contributor's institution / organization
 - Name of the contributor's lab / research group ( if applicable)
 
-## How to submit code using Git (detailed explanation)
+## How to submit code using Git
 
-Code submission can be performed directly to the repository by creating a feature branch containing the contributor information described above. A step by step guide is provided as follows:
+Code submission can be performed directly to the repository by creating a feature branch containing the contributor information described above. For contributors who are not familiar with Git syntax, we recommend using [Github Desktop](https://desktop.github.com/), which allows the above steps to be carried out easily.
+
+Briefly:
+- Clone the repository from github.com to your local machine
+- Create your new feature branch on your local machine
+- Add your code to this branch and commit the changes
+- Push the new branch to github.com
+- On github.com, select the **Pull Requests** tab and click on **New pull request**. For **base** select the **develop** branch and under **compare** select your feature branch. Click on **create pull request**.
+
+#### Alternatively, code can be submitted using command-line Git, as follows:
 
 ##### Installing Git
 To install a fresh copy of Git or to upgrade to the latest version, please follow the instructions outlined in: [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
