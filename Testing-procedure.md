@@ -3,6 +3,8 @@ We focus here on the **technical procedure**: please first read about the OSIPI 
 
 A basic introduction to pytest is provided [here](Pytest-basics).
 
+Tests should be contributed using Git, as described [here](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/wiki/How-to-contribute-code#how-to-submit-code-using-git).
+
 ## Technical procedure for developing tests
 In a nutshell, the procedure for adding/modifying tests for a specific area of functionality is:
 - Create new feature branch
