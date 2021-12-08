@@ -22,7 +22,7 @@ Our strategy is therefore to verify "reasonable" agreement between the output of
 In the longer term, it may be possible to explore quantitative performance in more detail.
 
 ### How much testing is done?
-We suggest that each type of functionality should be tested using 3 different sources of data: 2 sources of real scan data and 1 source of synthetic data. For example, the present tests of T1 measurement use data from (i) in-vivo prostate scans, (ii) in-vivo brain scans and (iii) a QIBA digital reference object. Within each data set, we suggest that multiple different cases should be tested, e.g. multiple voxels/ROIs in different tissues. For unit testing, it is not necessary to process entire images since this will make the tests slow.
+We suggest that each type of functionality should be tested using one or more sources of data, including real scan data and/or synthetic data. For example, the present tests of T1 measurement use data from (i) in-vivo prostate scans, (ii) in-vivo brain scans and (iii) a QIBA digital reference object. Within each data set, we suggest that multiple different cases should be tested, e.g. multiple voxels/ROIs in different tissues. For unit testing, it is not necessary to process entire images since this will make the tests slow.
 
 ### What data is used for testing?
 Data used for testing (i.e. input parameters, signals and reference values) should ideally be citeable as a publication, DOI or similar. If the data itself is not citeable then a reference describing the protocol, patient cohort and method used to obtain reference values can be cited.
