@@ -1,4 +1,4 @@
-Collection and testing of contributed open-source code is a current focus of the Taskforce. At present, we are focusing on developing unit tests for each type of functionality, e.g. T1 measurement, pharmacokinetic models etc. At a later stage, we will develop integration tests involving multiple elements of functionality.
+Collecting and testing of contributed open-source code is a current focus of the Taskforce. At present, we are focusing on developing unit tests for each type of functionality, e.g. T1 measurement, pharmacokinetic models etc. At a later stage, we will develop integration tests involving multiple elements of functionality.
 
 This page describes the general approach of Taskforce 2.3 to code testing. The procedure for developing and implementing tests is described in detail [here](Testing-procedure).
 
