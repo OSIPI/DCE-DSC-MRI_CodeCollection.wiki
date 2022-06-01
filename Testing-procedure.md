@@ -10,6 +10,7 @@ In a nutshell, the procedure for adding/modifying tests for a specific area of f
 - Create new feature branch
 - Add test datasets
 - Write new test functions
+- logging the results
 - Check that tests run locally
 - Push to github and submit a pull request to merge with the *develop* branch.
 - Request a "review" of the pull request from one of the task force co-leads and from anyone else as required.
@@ -101,6 +102,40 @@ np.testing.assert_allclose( [r1_nonlin_meas], [r1_ref], rtol=r_tol, atol=a_tol )
 ```
 Many different assert functions are available. In this example, it "compares the difference between measured and reference to atol + rtol * abs(reference)".
 
+### Logging the results
+In addition to the pass/fail result from pytest, we want to visualize the results from the tests (i.e. the output of the contributed code vs reference values). For this purpose, the reference and output values are saved in a csv file. To each test file the following steps need to be added:
+
+initialize the log file where a prefix for the filename is determined. For this we use the same notation as the src/test file notations. In addition, the column names need to be specified.
+```
+filename_prefix = ''
+
+
+def setup_module(module):
+    # initialize the logfiles
+    global filename_prefix # we want to change the global variable
+    os.makedirs('./test/results/DCEmodels', exist_ok=True)
+    filename_prefix = 'DCEmodels/TestResults_models'
+    log_init(filename_prefix, '_MJT_UoEdinburghUK_2CUM', ['label', 'time (us)', 'vp_ref', 'fp_ref', 'ps_ref', 'vp_meas', 'fp_meas', 'ps_meas'])
+
+```
+
+log results (before the assert statement)
+```
+    # log results
+    log_results(filename_prefix, '_MJT_UoEdinburghUK_2CUM', [
+        [label, f"{exc_time:.0f}", vp_ref, fp_ref, ps_ref, vp_meas, fp_meas, ps_meas]])
+```
+
+The execution time can be measured with the perf-counter. This needs to be added before and after the actual code has been run. However, so far we haven't really used this information.
+```
+    # run code
+    tic = perf_counter()
+    pk_pars, C_t_fit = dce_fit.conc_to_pkp(C_t_array, pk_model)
+    vp_meas = pk_pars['vp']
+    fp_meas = pk_pars['fp']
+    ps_meas = pk_pars['ps']
+    exc_time = 1e6 * (perf_counter() - tic)  # measure execution time
+```
 ### Running the tests locally
 To check that the tests are working locally, open a python console and navigate to the root directory of the repository:
 ```
