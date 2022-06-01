@@ -1,7 +1,7 @@
 OSIPI taskforce 2.3 exists to collect source code from members of the perfusion community. We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps.
 
 ## What is a code contribution?
-Currently, we are inviting contributions of source code files written in Python. Key required areas of functionality are listed under the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) but the list is not exhaustive.
+Currently, we are inviting contributions of source code files written in Python. Any functionality is welcome, new or core functionality. Even if a similar contribution is already available in the repository, the implementation might be different and it will be valuable to determine whether these give comparable outputs.
 
 Contribution of the following is encouraged but **optional**:
 - .py test files
@@ -14,9 +14,8 @@ Code can be contributed using Git. Briefly:
 - Add the files
 - Submit a pull request to merge the branch back into *develop*
 
-Queries regarding code submission can be submitted using the label 'question' on the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues) or addressed to [Sudarshan Ragunathan](mailto:sudarshan.ragunathan@gmail.com).
-
-If you would prefer to contribute via email or another mechanism, please contact the [task force leads](https://www.osipi.org/task-force-2-3/) or [Sudarshan Ragunathan](mailto:sudarshan.ragunathan@gmail.com).
+Queries regarding code submission can be submitted using the label 'question' on the [issue tracker](https://github.com/OSIPI/TF2.3-CodeLibrary/issues). 
+If you would prefer to contribute via email or another mechanism, please contact the [task force leads](https://www.osipi.org/task-force-2-3/).
 
 See below for detailed instructions on contributing code via Git.
 
@@ -67,3 +66,9 @@ Add contributions to feature branch (in folder src/original/\<initials\>_\<insti
 On github.com, select the **Pull Requests** tab and click on **New pull request**. 
 ![new pull request](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/pullrequest.png)
 In the drop-down for **base** select the **develop** branch and under **compare** select the branch with your commits. Click on create pull request. 
+
+
+## Workflow of new contributions
+The figure below summarizes the steps involved when a new contribution is added. First the contributor (or alternatively the TF member) adds the code as described above. When this is done, the test files can be created. If there is already test code and data available from other contributions, adding the tests files will be relatively straightforward. If not, suitable test data needs to be added and a test file needs to be created. To be able to update the notebooks, we need to add the contribution and some specific details to the *results-meta.json* file. The rest of the steps are performed automatically once the branch is merged with *develop*. If a notebook for this specific functionality is already, the results of the new contribution will be added automatically to the figures. If not, a new notebook needs to be created by one of the TF members.
+
+![adding a new contribution](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/new_code_contribution.jpg)
