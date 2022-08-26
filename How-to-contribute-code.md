@@ -1,12 +1,17 @@
-OSIPI taskforce 2.3 exists to collect source code from members of the perfusion community. We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps.
+OSIPI Taskforce 2.3 exists to collect source code from members of the 
+perfusion community. We invite colleagues to contribute source code for performing one or more DCE-MRI or DSC-MRI processing steps.
 
 ## What is a code contribution?
-Currently, we are inviting contributions of source code files written in Python. Any functionality is welcome, new or core functionality. Even if a similar contribution is already available in the repository, the implementation might be different and it will be valuable to determine whether these give comparable outputs.
+Currently, we are inviting contributions of source code files written in 
+Python. Contributions are welcome, regardless of whether they duplicate 
+functionality already present in the repository.
 
 Contribution of the following is encouraged but **optional**:
 - .py test files
-- any test data
-- files containing other relevant data or information, e.g. typical real-world applications of code, scripts, known features and limitations, citations etc.
+- test data
+- files containing other relevant data or information, e.g. typical 
+  real-world applications of code, scripts, known features and limitations, 
+  citations etc.
 
 ## How do I contribute code (in a nutshell)?
 Code can be contributed using Git. Briefly:
@@ -25,16 +30,21 @@ To help facilitate an organized approach to housing community-contributed source
 
 **src/original/\<initials\>_\<institution\>\<country\>**, e.g. src/original/ST_SydneyAus  
 
-Within this folder, the structure is up to you and you may include multiple types of functionality.  
-Further information should be included (e.g. in a readme file or within source code files):
-- Identify the component of the DCE/DCE pipeline that the code is intended to represent
+Within this folder, the structure is up to you and you may include multiple 
+types of perfusion functionality.  
+Further information can be included (e.g. in a readme file or within source 
+code files):
+- Identify the component of the DCE/DSC pipeline that the code is intended 
+  to represent
 - Name of author(s)
 - Name of the contributor's institution / organization
-- Name of the contributor's lab / research group ( if applicable)
+- Name of the contributor's lab / research group (if applicable)
 
 ## How to submit code using Git
 
-Code submission can be performed directly to the repository by creating a feature branch containing the contributor information described above. For contributors who are not familiar with Git syntax, we recommend using [Github Desktop](https://desktop.github.com/), which allows the above steps to be carried out easily.
+Code submission can be performed directly to the repository by creating a 
+feature branch as described above. For contributors who are not familiar with 
+Git syntax, we recommend using [Github Desktop](https://desktop.github.com/), which allows the above steps to be carried out easily.
 
 Briefly:
 - Clone the repository from github.com to your local machine
@@ -65,7 +75,8 @@ Add contributions to feature branch (in folder src/original/\<initials\>_\<insti
 ##### In GitHub, make a pull request from your new feature branch to *develop* for approval.
 On github.com, select the **Pull Requests** tab and click on **New pull request**. 
 ![new pull request](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/pullrequest.png)
-In the drop-down for **base** select the **develop** branch and under **compare** select the branch with your commits. Click on create pull request. 
+. In the drop-down for **base** select the **develop** branch and under 
+**compare** select the branch with your commits. Click on create pull request. 
 
 
 ## Workflow of new contributions

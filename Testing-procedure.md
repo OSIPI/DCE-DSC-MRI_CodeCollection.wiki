@@ -9,10 +9,9 @@ Tests should be contributed using Git, as described [here](https://github.com/OS
 In a nutshell, the procedure for adding/modifying tests for a specific area of functionality is:
 - Create new feature branch
 - Add test datasets
-- Write new test functions
-- logging the results
+- Write new test functions, including results logging
 - Check that tests run locally
-- Push to github and submit a pull request to merge with the *develop* branch.
+- Push to Github and submit a pull request to merge with the *develop* branch.
 - Request a "review" of the pull request from one of the task force co-leads and from anyone else as required.
 
 The following sections cover specific aspects of this process. The existing [tests for T1 measurement](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/tree/develop/test/T1_mapping) will be used for illustration.
@@ -20,8 +19,9 @@ The following sections cover specific aspects of this process. The existing [tes
 ### Location and naming
 The name of the new feature branch should describe what is being done, e.g. "T1mapping_test_update".
 Test files and data should be grouped into a single folder for a specific type of functionality, e.g. test/T1_mapping.  
-Tests for all code contributions containing this functionality will be put here.
-Test functions should be named to reflect the functionality and the origin of the code contribution, e.g. test_t1_ST_SydneyAus.py.
+Tests for all code contributions containing this functionality will live here.
+Test file and method names should be named to reflect the functionality and 
+the origin of the code contribution, e.g. test_t1_ST_SydneyAus.py.
 
 ### Adding the test data
 First we need some data. This can be stored in e.g. test/T1_mapping/data.  
@@ -105,7 +105,8 @@ Many different assert functions are available. In this example, it "compares the
 ### Logging the results
 In addition to the pass/fail result from pytest, we want to visualize the results from the tests (i.e. the output of the contributed code vs reference values). For this purpose, the reference and output values are saved in a csv file. To each test file the following steps need to be added:
 
-initialize the log file where a prefix for the filename is determined. For this we use the same notation as the src/test file notations. In addition, the column names need to be specified.
+Initialize the log file where a prefix for the filename is determined. For 
+this we use the same notation as the src/test file notations. In addition, the column names need to be specified.
 ```
 filename_prefix = ''
 
