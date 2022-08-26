@@ -1,5 +1,5 @@
 An overview of the repository structure can be seen below:
-![repository structure](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/structure_fig_compressed.tif)
+![repository structure](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/images/structure.jpg)
 
 ## Branch Structure
 The default and working branch of the repository is *develop*.
