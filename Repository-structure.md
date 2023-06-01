@@ -32,4 +32,4 @@ Information about the code and the repository is available in:
 - [doc/code_contributions_record.csv](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/blob/develop/doc/code_contributions_record.csv): record of code contributions and tests
 - [Issues](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/issues): issues raised, calls for code contributions and other developments to the repository
 - [Automated test results](https://github.com/OSIPI/DCE-DSC-MRI_CodeCollection/actions). Click on a workflow run, "show all jobs", select a build, then "Test with pytest"
-- [Visualisation of test results](http://osipi.org/DCE-DSC-MRI_TestResults)
+- [Visualisation of test results](http://osipi.github.io/DCE-DSC-MRI_TestResults)
