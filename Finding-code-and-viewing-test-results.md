@@ -67,10 +67,8 @@ of entries. Each entry contains the `path`, `filename`, `category`, `method`
 and `author`. To incorporate future results, one can just update this JSON 
 file. This is currently done manually.
 
-From these notebooks a [website](http://osipi.
-org/DCE-DSC-MRI_TestResults/intro.html) is created to provide an overview of 
-the results. The website is hosted on a different repository (https://github.
-com/OSIPI/DCE-DSC-MRI_TestResults). The notebooks are automatically pushed 
+From these notebooks a [website](https://osipi.github.io/DCE-DSC-MRI_TestResults/) is created to provide an overview of 
+the results. The website is hosted on a different repository (https://github.com/OSIPI/DCE-DSC-MRI_TestResults). The notebooks are automatically pushed 
 to this repository. The folder *notebooks* in the code repository also 
 contains other markdown files used to generate the webpages and a table of 
 contents (_toc.yml). This file describes the structure of the website. 
